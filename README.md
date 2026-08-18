@@ -33,7 +33,7 @@ them to resolution, and reports a data clean rate - end to end.
 | Application Support responsibility | What this project does |
 |---| ---|
 | Monitor system performance and report anomalies | Runs automated edit checks that flag anomalies across range, logic, completeness, and duplicates |
-| Identify and solve issues (\u201csoftware detective\u201d) | Auto-generates a query (discrepancy) for every failed check, with severity and a root-cause message |
+| Identify and solve issues (software detective) | Auto-generates a query (discrepancy) for every failed check, with severity and a root-cause message |
 | Document issues and resolutions, build knowledge base | The Open / Answered / Closed lifecycle captures every resolution with notes; code plus this README act as runnable documentation |
 | Data handling and management (clinical context) | Follows the real CDM flow: eCRF data, edit checks, query management, data clean rate before database lock |
 | Problem-solving and collaboration | Rules are the tunable business-logic layer; the dashboard is the cross-functional reporting view |
