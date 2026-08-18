@@ -1,0 +1,10 @@
+query_id,query_date,subject_id,site,visit_name,field,value,rule,expected,severity,status,message
+Q001,2026-08-18,SUBJ-001,Site-01,Screening,age,15,AGE_MATCH,~45 from birth_date,Medium,Open,Age does not match the recorded birth date
+Q002,2026-08-18,SUBJ-001,Site-01,Screening,age,15,AGE_RANGE,18-90,High,Open,Age 15 outside allowed range 18-90
+Q003,2026-08-18,SUBJ-002,Site-01,Screening,sex,(blank),SEX_VALID,Male or Female,High,Open,Sex is missing or not a valid value
+Q004,2026-08-18,SUBJ-003,Site-01,Screening,systolic_bp,250,BP_RANGE,90-200,High,Open,systolic_bp 250.0 outside range 90-200
+Q005,2026-08-18,SUBJ-004,Site-02,Baseline,visit_date,2025-09-10,VISIT_DATE_LOGIC,>= enrollment (2025-09-20),High,Open,Visit date is before enrollment date
+Q006,2026-08-18,SUBJ-005,Site-02,Screening,temperature_c,41.5,TEMPERATURE_RANGE,35.5-38.0,Medium,Open,Temperature 41.5 outside 35.5-38.0 C
+Q007,2026-08-18,SUBJ-006,Site-02,Week 4,visit_name,Week 4,DUPLICATE,unique per subject,High,Open,Duplicate subject-visit record
+Q008,2026-08-18,SUBJ-007,Site-03,Screening,informed_consent_date,2025-10-01,CONSENT_LOGIC,<= enrollment (2025-09-23),Medium,Open,Informed consent date is after enrollment date
+Q009,2026-08-18,SUBJ-008,Site-03,Baseline,weight_kg,(blank),WEIGHT_REQUIRED,30-200,Medium,Open,Weight is required
